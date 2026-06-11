@@ -1,0 +1,305 @@
+/* =========================
+   RESET + BASE
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+}
+
+body {
+    background: #0b0b12;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    background: linear-gradient(90deg, #ff4d4d, #7c4dff, #00d4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li {
+    cursor: pointer;
+    transition: 0.3s;
+    color: #cfcfcf;
+}
+
+.nav-links li:hover {
+    color: #00d4ff;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #1a1a2e, #0b0b12);
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    max-width: 800px;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #ff4d4d, #7c4dff, #00d4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #bdbdbd;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    padding: 12px 25px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Primary Button */
+.primary {
+    background: linear-gradient(90deg, #ff4d4d, #7c4dff);
+    color: white;
+}
+
+.primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(124, 77, 255, 0.5);
+}
+
+/* Secondary Button */
+.secondary {
+    background: transparent;
+    border: 2px solid #00d4ff;
+    color: #00d4ff;
+}
+
+.secondary:hover {
+    background: #00d4ff;
+    color: black;
+    transform: scale(1.05);
+}
+
+/* =========================
+   TRUSTED SECTION
+========================= */
+.trusted {
+    text-align: center;
+    padding: 60px 8%;
+    color: #bdbdbd;
+}
+
+.brands {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    font-weight: bold;
+    color: #777;
+}
+
+/* =========================
+   FEATURES
+========================= */
+.features {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.feature {
+    background: #151523;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s;
+    border: 1px solid transparent;
+}
+
+.feature:hover {
+    transform: translateY(-10px);
+    border: 1px solid #00d4ff;
+    box-shadow: 0 10px 30px rgba(0, 212, 255, 0.2);
+}
+
+/* =========================
+   ABOUT
+========================= */
+.about {
+    padding: 80px 8%;
+    text-align: center;
+    background: #0f0f1a;
+}
+
+.about h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   SERVICES
+========================= */
+.services {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.service-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.box {
+    background: #151523;
+    padding: 30px;
+    width: 220px;
+    border-radius: 15px;
+    transition: 0.3s;
+    border: 1px solid transparent;
+}
+
+.box:hover {
+    transform: translateY(-10px);
+    border: 1px solid #ff4d4d;
+}
+
+/* =========================
+   TESTIMONIALS
+========================= */
+.testimonials {
+    padding: 80px 8%;
+    text-align: center;
+    background: #0f0f1a;
+}
+
+.testimonial-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.testimonial {
+    background: #151523;
+    padding: 25px;
+    width: 300px;
+    border-radius: 15px;
+    color: #cfcfcf;
+    transition: 0.3s;
+}
+
+.testimonial:hover {
+    transform: scale(1.05);
+    border: 1px solid #7c4dff;
+}
+
+/* =========================
+   CTA
+========================= */
+.cta {
+    padding: 80px 8%;
+    text-align: center;
+    background: linear-gradient(90deg, #ff4d4d, #7c4dff, #00d4ff);
+}
+
+.cta h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.cta button {
+    background: black;
+    color: white;
+}
+
+.cta button:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0b0b12;
+    color: #777;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .brands {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
